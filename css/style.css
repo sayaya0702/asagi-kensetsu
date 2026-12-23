@@ -479,6 +479,8 @@ ul{list-style:none;padding:0}
 .detail__media.detail__media--logo img{object-fit:contain;padding:clamp(1.6rem,5vw,3rem);mix-blend-mode:multiply}
 .detail__media.detail__media--duo{position:static;aspect-ratio:auto;height:auto;background:var(--washi);display:flex;gap:clamp(1.2rem,5vw,3.5rem);justify-content:center;align-items:center;padding:clamp(1.8rem,5vw,3rem);flex-wrap:wrap}
 .detail__media.detail__media--duo img{position:static;inset:auto;width:clamp(130px,38%,220px);height:auto;object-fit:contain;mix-blend-mode:multiply}
+.badge-new{display:inline-block;background:#e8503a;color:#fff;font-family:var(--font-en);font-size:.62rem;font-weight:700;letter-spacing:.07em;line-height:1;padding:.3em .5em;border-radius:4px;margin-left:.5em;vertical-align:middle;animation:newpulse 2.4s ease-in-out infinite}
+@keyframes newpulse{0%,100%{opacity:1}50%{opacity:.5}}
 .ba{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.9rem}
 .ba__item{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:3/4;background:var(--washi-2);box-shadow:var(--shadow-sm)}
 .ba__item img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
